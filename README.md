@@ -73,10 +73,6 @@ The Excel report includes the following fields:
 2. Release Notes
 3. Website Testing Coverage
 
-## Important Note
-
-The documented entries represent candidate issues and testing scenarios. Each issue should be reproduced and its actual behaviour verified before being treated as a confirmed defect. Bug status and actual results should be updated based on testing evidence.
-
 ## Conclusion
 
 This assignment provides practical exposure to manual software testing, defect identification, bug documentation, severity classification, and priority assignment across different web applications.
